@@ -1,0 +1,9 @@
+div#miFormulario{
+    width: 375px;
+    border: solid 1px;
+    padding: 25px;
+    background-color: #FE7F2D;
+    margin-left: calc(50% - 180px);
+    margin-top: 19px;
+    border-radius: 20px;
+}

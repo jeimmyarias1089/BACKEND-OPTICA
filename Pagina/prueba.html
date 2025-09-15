@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperación de Cuenta</title>
+</head>
+<div style="font-family: Arial, sans-serif; background-color: #f4f4f9; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; height: 100vh;">
+
+    <div style="background-color: white; padding: 40px; border-radius: 10px; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); width: 300px; text-align: center;">
+        <h2 style="color: #4CAF50;">Recuperación de Cuenta</h2>
+        <p style="color: #555;">Este es tu código de recuperación. Utilízalo para restablecer tu contraseña.</p>
+
+        <!-- Muestra el código de recuperación -->
+        <div style="font-size: 24px; font-weight: bold; background-color: #f1f1f1; padding: 10px; border-radius: 5px; margin: 20px 0;">
+            123456
+        </div>
+
+        <form action="/restablecer-contraseña" method="POST">
+            <input type="password" name="nueva_contraseña" placeholder="Nueva Contraseña" required style="width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+            <button type="submit" style="background-color: #4CAF50; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; width: 100%;">Restablecer Contraseña</button>
+        </form>
+
+        <p style="margin-top: 10px; color: #777; font-size: 14px;">Si no solicitaste un código de recuperación, ignora este mensaje.</p>
+    </div>
+
+</div>
+</html>
+

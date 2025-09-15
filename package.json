@@ -1,0 +1,22 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "descripcion",
+  "main": "app.js",
+  "scripts": {
+    "start": "",
+    "test": "jest"
+  },
+  "author": "carolina arias",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "jest": "^29.7.0",
+    "mongoose": "^8.9.1",
+    "nodemailer": "^6.9.16",
+    "sha256": "^0.2.0"
+  }
+}
